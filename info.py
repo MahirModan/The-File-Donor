@@ -13,9 +13,9 @@ def is_enabled(value, default):
 
 # Bot information
 SESSION = environ.get('SESSION', 'Media_search')
-API_ID = int(environ.get('API_ID', '27171281'))
-API_HASH = environ.get('API_HASH', '0828d8b4587a012f217eff8489a1fb10')
-BOT_TOKEN = environ.get('BOT_TOKEN', '6187887709:AAFPzNS6wNT52ruMyukROCXj3vWe6el2wkg')
+API_ID = int(environ.get('API_ID', '14769951'))
+API_HASH = environ.get('API_HASH', 'b1bdb71a659b1c98b37c8f557d908e1f')
+BOT_TOKEN = environ.get('BOT_TOKEN', '9017157095:AAEyKJRHz0Pb00Jtri-Tarlec3UZvqKmWEk')
 
 # Bot settings
 CACHE_TIME = int(environ.get('CACHE_TIME', 300))
